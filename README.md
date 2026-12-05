@@ -1,1 +1,19 @@
 # Python-for-Data-Science-and-Machine-Learning-Bootcamp
+
+## Ferramentas:
+As ferrementas utilizadas serão utilizadas dentro o VSCode, por meio de extenções:
+- Python(Microsoft);
+- Jupyter(Microsoft), já vem com o Kernel a ser utilizado;
+
+### Anaconda:
+- É uma distribuição completa do Python focada em ciência de dados. 
+- Além de instalar o Python, ela já traz pré-instaladas as principais bibliotecas (como NumPy, Pandas, Matplotlib, Scikit-Learn);
+- Inclui o Conda, um gerenciador de pacotes e ambientes virtuais (parecido com o que o NuGet + SDKs fazem no ecossistema .NET).
+
+### Jupyter (Notebook ou JupyterLab):
+- É o ambiente interativo onde você escreve e executa o código. Diferente de uma IDE tradicional (como o VS Code ou Visual Studio) em que você roda um programa inteiro de uma vez, o Jupyter divide o código em células. 
+- Você executa um bloco por vez, vê o resultado (tabelas, gráficos, saídas) logo abaixo da célula e pode misturar código com anotações em Markdown — ideal para explorar dados passo a passo.
+
+## Comandos:
+- Para utilizar alguns comandos Python deve-se utilizar ```Ctrl + Shift + P```:
+    - **Criar novo arquivo Python:** ```New Jupyter Notebook```;
