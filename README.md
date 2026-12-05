@@ -17,3 +17,14 @@ As ferrementas utilizadas serão utilizadas dentro o VSCode, por meio de extenç
 ## Comandos:
 - Para utilizar alguns comandos Python deve-se utilizar ```Ctrl + Shift + P```:
     - **Criar novo arquivo Python:** ```New Jupyter Notebook```;
+
+
+## Organizando ambiente de desenvolvimento no VSCode sem baixar nada externamente:
+- A primeira vez que você rodar vai aparecer essa mensagem:
+- ![alt text](image.png)
+- Então você pode clicar em instalar, mas se não der certo vai aparecer essa mensagem de erro:
+- ![alt text](image-1.png)
+- Clique em **Create a Python Environment**
+- ![alt text](image-2.png)
+- E clique na opção recomendada!
+- Pronto agora tudo funciona corretamente!
