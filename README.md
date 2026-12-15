@@ -17,7 +17,7 @@ As ferrementas utilizadas serão utilizadas dentro o VSCode, por meio de extenç
 ## Comandos:
 - Para utilizar alguns comandos Python deve-se utilizar ```Ctrl + Shift + P```:
     - **Criar novo arquivo Python:** ```New Jupyter Notebook```;
-
+    - **Criar nova celula:** ```Alt + Enter```;
 
 ## Organizando ambiente de desenvolvimento no VSCode sem baixar nada externamente:
 - A primeira vez que você rodar vai aparecer essa mensagem:
