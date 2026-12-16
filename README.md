@@ -9,6 +9,7 @@ As ferrementas utilizadas serão utilizadas dentro o VSCode, por meio de extenç
 - É uma distribuição completa do Python focada em ciência de dados. 
 - Além de instalar o Python, ela já traz pré-instaladas as principais bibliotecas (como NumPy, Pandas, Matplotlib, Scikit-Learn);
 - Inclui o Conda, um gerenciador de pacotes e ambientes virtuais (parecido com o que o NuGet + SDKs fazem no ecossistema .NET).
+- Porém com o uso do VSCode pode-se apenas usar a extenção e o Anaconda ser dispensável;
 
 ### Jupyter (Notebook ou JupyterLab):
 - É o ambiente interativo onde você escreve e executa o código. Diferente de uma IDE tradicional (como o VS Code ou Visual Studio) em que você roda um programa inteiro de uma vez, o Jupyter divide o código em células. 
@@ -28,3 +29,9 @@ As ferrementas utilizadas serão utilizadas dentro o VSCode, por meio de extenç
 - ![alt text](image-2.png)
 - E clique na opção recomendada!
 - Pronto agora tudo funciona corretamente!
+
+## Ambientes Virtuais:
+- É possível ter multiplas versões de Python em uma maquina;
+- Como por exemplo Py 2.7 e outra 3.5;
+- Existe uma biblioteca **Virtualenv** para distribuições normais em Python;
+- Pode ser criado com [Anaconda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
