@@ -20,8 +20,9 @@ As ferrementas utilizadas serão utilizadas dentro o VSCode, por meio de extenç
     - **Criar novo arquivo Python:** ```New Jupyter Notebook```;
     - **Criar nova celula:** ```Alt + Enter```;
     - **Confirmar que o ipykernel está no .venv-1:** ```uv pip list | Select-String ipykernel```;
-    - **Registrar o .venv-1 como kernel do Jupyter:** ```python -m ipykernel install --user --name venv-1 --display-name "Python (.venv-1)";```
-    - **Intalar biblioteca NumPy:** ```uv pip install numpy```
+    - **Registrar o .venv-1 como kernel do Jupyter:** ```python -m ipykernel install --user --name venv-1 --display-name "Python (.venv-1)"```;
+    - **Instalar biblioteca NumPy:** ```uv pip install numpy```;
+    - **Apagar última celula:** ```x```;
 
 ## Organizando ambiente de desenvolvimento no VSCode sem baixar nada externamente:
 - A primeira vez que você rodar vai aparecer essa mensagem:
